@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline Match Card Generator</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Offline Match Card Generator</h1>
+        
+        <div class="editor-panel" id="editor-panel">
+            <div class="form-group">
+                <label for="team1">Team 1 Name</label>
+                <input type="text" id="team1" value="Sliders FC">
+            </div>
+            
+            <div class="form-group">
+                <label for="team2">Team 2 Name</label>
+                <input type="text" id="team2" value="Katulye FC">
+            </div>
+            
+            <div class="form-group">
+                <label for="venue">Venue</label>
+                <input type="text" id="venue" value="Katulye Ground">
+            </div>
+            
+            <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" value="2025-08-24">
+            </div>
+            
+            <div class="form-group">
+                <label for="time">Time</label>
+                <input type="time" id="time" value="15:00">
+            </div>
+            
+            <div class="form-group">
+                <label for="competition">Competition</label>
+                <input type="text" id="competition" value="Friendly Match">
+            </div>
+            
+            <div class="button-group">
+                <button id="generate-btn">Generate Card</button>
+            </div>
+        </div>
+        
+        <div class="preview-panel" id="preview-panel">
+            <div class="match-card" id="card-to-download">
+                <div class="card-header">
+                    <h1>Football Match</h1>
+                    <div class="vs-badge">VS</div>
+                    <div class="teams">
+                        <div class="team">
+                            <div class="team-logo">
+                                <span id="team1-logo">S</span>
+                            </div>
+                            <div class="team-name" id="team1-name">Sliders FC</div>
+                        </div>
+                        <div class="team">
+                            <div class="team-logo">
+                                <span id="team2-logo">K</span>
+                            </div>
+                            <div class="team-name" id="team2-name">Katulye FC</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-body">
+                    <div class="match-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <span>V</span>
+                            </div>
+                            <div class="detail-text">
+                                <h3>Venue</h3>
+                                <p id="venue-text">Katulye Ground</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <span>T</span>
+                            </div>
+                            <div class="detail-text">
+                                <h3>Time</h3>
+                                <p id="time-text">1500 HRS (3:00 PM)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <span>D</span>
+                            </div>
+                            <div class="detail-text">
+                                <h3>Date</h3>
+                                <p id="date-text">24th August 2025</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <span>C</span>
+                            </div>
+                            <div class="detail-text">
+                                <h3>Competition</h3>
+                                <p id="competition-text">Friendly Match</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hashtags">
+                        <div class="hashtag" id="hashtag1">#SlidersFC</div>
+                        <div class="hashtag" id="hashtag2">#KatulyeFC</div>
+                        <div class="hashtag">#Football</div>
+                        <div class="hashtag">#LocalDerby</div>
+                    </div>
+                    
+                    <div class="footer-note">
+                        Come out and support your team! It's going to be a fiery encounter!
+                    </div>
+                </div>
+            </div>
+            
+            <div class="preview-buttons">
+                <button id="edit-btn">Edit Card</button>
+                <button id="download-btn">Download as Image</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="company-name">Mzingcano Ent.</div>
+            <div class="developer">Developed by Seamus</div>
+            <div class="copyright" id="copyright">© 2023</div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
